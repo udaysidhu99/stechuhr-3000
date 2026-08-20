@@ -96,7 +96,7 @@ export function AddEditEntryDialog({ entry, defaultDate, onClose, onSave }: AddE
         )}
 
         {computedHours != null && !Number.isNaN(computedHours) && computedHours > 0 && (
-          <div style={{ fontSize: 12, color: "#333" }}>
+          <div style={{ fontSize: 16, color: "#333" }}>
             = {computedHours.toFixed(2)} hours{overnight ? " (next day)" : ""}
           </div>
         )}
@@ -105,7 +105,7 @@ export function AddEditEntryDialog({ entry, defaultDate, onClose, onSave }: AddE
           <TextArea value={description} onChange={(e) => setDescription(e.target.value)} placeholder="What did you work on?" />
         </Field>
 
-        {error && <div style={{ color: "#a00", fontSize: 12 }}>{error}</div>}
+        {error && <div style={{ color: "#a00", fontSize: 16 }}>{error}</div>}
 
         <div className="retro-modal-actions">
           <Button type="button" onClick={onClose}>

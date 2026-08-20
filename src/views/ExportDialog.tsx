@@ -97,11 +97,11 @@ export function ExportDialog({ currentRange, settings, onClose }: ExportDialogPr
     <Modal title="Export Report" onClose={onClose} width={360}>
       <form onSubmit={handleExport} style={{ display: "flex", flexDirection: "column", gap: 12 }}>
         <div style={{ display: "flex", gap: 16 }}>
-          <label style={{ display: "flex", gap: 6, fontSize: 13, alignItems: "center" }}>
+          <label style={{ display: "flex", gap: 6, fontSize: 17, alignItems: "center" }}>
             <input type="radio" checked={!useCustomRange} onChange={() => setUseCustomRange(false)} />
             Current pay period ({formatPeriodLabel(currentRange)})
           </label>
-          <label style={{ display: "flex", gap: 6, fontSize: 13, alignItems: "center" }}>
+          <label style={{ display: "flex", gap: 6, fontSize: 17, alignItems: "center" }}>
             <input type="radio" checked={useCustomRange} onChange={() => setUseCustomRange(true)} />
             Custom range
           </label>
@@ -119,31 +119,31 @@ export function ExportDialog({ currentRange, settings, onClose }: ExportDialogPr
         )}
 
         <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-          <label style={{ display: "flex", gap: 6, fontSize: 13, alignItems: "center" }}>
+          <label style={{ display: "flex", gap: 6, fontSize: 17, alignItems: "center" }}>
             <input type="checkbox" checked={exportCsv} onChange={(e) => setExportCsv(e.target.checked)} />
             CSV (spreadsheet)
           </label>
-          <label style={{ display: "flex", gap: 6, fontSize: 13, alignItems: "center" }}>
+          <label style={{ display: "flex", gap: 6, fontSize: 17, alignItems: "center" }}>
             <input type="checkbox" checked={exportText} onChange={(e) => setExportText(e.target.checked)} />
             Plain text
           </label>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-          <div style={{ fontSize: 13, fontWeight: 700 }}>Fields to include</div>
+          <div style={{ fontSize: 17, fontWeight: 700 }}>Fields to include</div>
           {EXPORT_FIELD_OPTIONS.map((opt) => (
-            <label key={opt.key} style={{ display: "flex", gap: 6, fontSize: 13, alignItems: "center" }}>
+            <label key={opt.key} style={{ display: "flex", gap: 6, fontSize: 17, alignItems: "center" }}>
               <input type="checkbox" checked={fields.includes(opt.key)} onChange={() => toggleField(opt.key)} />
               {opt.label}
             </label>
           ))}
-          <div style={{ fontSize: 11, color: "#666" }}>
+          <div style={{ fontSize: 15, color: "#666" }}>
             Saved automatically as your default for future exports. Totals and Gross Payout are always included.
           </div>
         </div>
 
         {status && (
-          <div style={{ fontSize: 12, color: status.startsWith("Export failed") ? "#a00" : "#333" }}>{status}</div>
+          <div style={{ fontSize: 16, color: status.startsWith("Export failed") ? "#a00" : "#333" }}>{status}</div>
         )}
 
         <div className="retro-modal-actions">

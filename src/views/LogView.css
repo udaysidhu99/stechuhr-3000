@@ -30,7 +30,7 @@
 
 .log-period-label {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 18px;
   padding: 0 6px;
 }
 
@@ -48,7 +48,7 @@
   display: flex;
   justify-content: flex-end;
   gap: 24px;
-  font-size: 14px;
+  font-size: 18px;
   padding: 8px 4px;
   border-top: 1px solid #999;
 }

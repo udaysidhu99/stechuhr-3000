@@ -11,7 +11,7 @@ A retro Classic Mac OS-styled time tracker for logging hourly work, calculating 
 - **Export** — CSV and/or plain text, for the current pay period or any custom date range, with a choosable set of columns (date, time, hours, description) that's remembered as your default
 - **Configurable date format** — American (MM/DD/YYYY), British (DD/MM/YYYY), or German (DD.MM.YYYY)
 - **JSON backup & restore** — back up everything (entries + settings) to a file, restore from one later
-- **Classic Mac OS look** — beveled "Platinum" UI, pinstripe title bars, and a bundled retro pixel font (Silkscreen, SIL OFL licensed)
+- **Classic Mac OS look** — beveled "Platinum" UI, pinstripe title bars, and a bundled retro terminal font (VT323, SIL OFL licensed)
 - **Native macOS menu bar** — Add Entry (⌘N), Settings (⌘,), Export (⌘E), plus a sound-effects toggle, with standard Edit/Window menus
 - **Retro chime sounds** — a short chime on successful save/export, an alert tone on destructive confirmations; togglable from Settings or the menu bar
 - **Fully local** — SQLite storage on your machine, no account, no cloud

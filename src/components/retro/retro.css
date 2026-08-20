@@ -1,15 +1,7 @@
 @font-face {
-  font-family: "Silkscreen";
-  src: url("../../assets/fonts/Silkscreen-Regular.ttf") format("truetype");
+  font-family: "VT323";
+  src: url("../../assets/fonts/VT323-Regular.ttf") format("truetype");
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Silkscreen";
-  src: url("../../assets/fonts/Silkscreen-Bold.ttf") format("truetype");
-  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -21,7 +13,7 @@
   --bevel-hi: #ffffff;
   --bevel-lo: #808080;
   --accent: #3366cc;
-  --font-display: "Silkscreen", Geneva, "Lucida Grande", Verdana, sans-serif;
+  --font-display: "VT323", "Courier New", monospace;
   --font-body: var(--font-display);
 }
 

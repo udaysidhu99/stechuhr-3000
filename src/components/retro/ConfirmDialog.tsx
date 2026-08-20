@@ -39,7 +39,7 @@ export function ConfirmDialog({
 
   return (
     <Modal title={title} onClose={onCancel} width={320}>
-      <div style={{ fontSize: 14, lineHeight: 1.5 }}>{message}</div>
+      <div style={{ fontSize: 18, lineHeight: 1.5 }}>{message}</div>
       <div className="retro-modal-actions">
         <Button type="button" onClick={onCancel} disabled={busy}>
           {cancelLabel}

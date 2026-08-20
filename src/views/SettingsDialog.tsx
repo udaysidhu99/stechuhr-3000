@@ -145,13 +145,13 @@ export function SettingsDialog({ settings, onClose, onSaved, onDataChanged }: Se
           </Select>
         </Field>
 
-        <label style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13 }}>
+        <label style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 17 }}>
           <input type="checkbox" checked={soundEnabled} onChange={(e) => setSoundEnabled(e.target.checked)} />
           Enable Sounds
         </label>
 
-        <div style={{ fontSize: 13, fontWeight: 700, marginTop: 4 }}>Pay Period (used for Export)</div>
-        <div style={{ fontSize: 11, color: "#666", marginTop: -8 }}>
+        <div style={{ fontSize: 17, fontWeight: 700, marginTop: 4 }}>Pay Period (used for Export)</div>
+        <div style={{ fontSize: 15, color: "#666", marginTop: -8 }}>
           Defines the date range Export uses for "Current period" reports and payout totals — it doesn't affect the
           calendar view above, which always shows the whole month.
         </div>
@@ -179,7 +179,7 @@ export function SettingsDialog({ settings, onClose, onSaved, onDataChanged }: Se
         <Field label={periodType === "monthly" ? "Period Start (day of month is used)" : "Period Start Date"}>
           <DateInput value={periodAnchor} onChange={(e) => setPeriodAnchor(e.target.value)} />
         </Field>
-        <div style={{ fontSize: 11, color: "#666", marginTop: -8 }}>
+        <div style={{ fontSize: 15, color: "#666", marginTop: -8 }}>
           {periodType === "monthly"
             ? "Only the day-of-month matters — pay periods start on this day every month (e.g. the 15th to the 14th)."
             : periodType === "weekly"
@@ -189,8 +189,8 @@ export function SettingsDialog({ settings, onClose, onSaved, onDataChanged }: Se
                 : "Pick any date that was the first day of one of your pay periods — periods repeat every N days from it."}
         </div>
 
-        <div style={{ fontSize: 13, fontWeight: 700, marginTop: 4 }}>Backup &amp; Restore</div>
-        <div style={{ fontSize: 11, color: "#666", marginTop: -8 }}>
+        <div style={{ fontSize: 17, fontWeight: 700, marginTop: 4 }}>Backup &amp; Restore</div>
+        <div style={{ fontSize: 15, color: "#666", marginTop: -8 }}>
           Save everything (entries and settings) to a JSON file, or restore from one. Restoring replaces all current
           data.
         </div>
@@ -203,8 +203,8 @@ export function SettingsDialog({ settings, onClose, onSaved, onDataChanged }: Se
           </Button>
         </div>
 
-        <div style={{ fontSize: 13, fontWeight: 700, marginTop: 4, color: "#a00" }}>Danger Zone</div>
-        <div style={{ fontSize: 11, color: "#666", marginTop: -8 }}>
+        <div style={{ fontSize: 17, fontWeight: 700, marginTop: 4, color: "#a00" }}>Danger Zone</div>
+        <div style={{ fontSize: 15, color: "#666", marginTop: -8 }}>
           Permanently deletes every logged time entry. Your rate, currency, pay period, and export settings are
           untouched.
         </div>
@@ -214,8 +214,8 @@ export function SettingsDialog({ settings, onClose, onSaved, onDataChanged }: Se
           </Button>
         </div>
 
-        {status && <div style={{ fontSize: 12, color: "#333" }}>{status}</div>}
-        {error && <div style={{ color: "#a00", fontSize: 12 }}>{error}</div>}
+        {status && <div style={{ fontSize: 16, color: "#333" }}>{status}</div>}
+        {error && <div style={{ color: "#a00", fontSize: 16 }}>{error}</div>}
 
         <div className="retro-modal-actions">
           <Button type="button" onClick={onClose}>
