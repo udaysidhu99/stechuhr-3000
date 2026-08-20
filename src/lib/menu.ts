@@ -12,7 +12,7 @@ export async function buildAppMenu(callbacks: AppMenuCallbacks): Promise<{ sound
   const appSubmenu = await Submenu.new({
     text: "Stechuhr 3000",
     items: [
-      await PredefinedMenuItem.new({ item: { About: { name: "Stechuhr 3000", version: "0.1.0" } } }),
+      await PredefinedMenuItem.new({ item: { About: { name: "Stechuhr 3000", version: "0.1.1" } } }),
       await PredefinedMenuItem.new({ item: "Separator" }),
       await MenuItem.new({
         id: "settings",
