@@ -1,0 +1,57 @@
+.retro-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.retro-modal {
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.3);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.retro-modal .retro-titlebar {
+  justify-content: space-between;
+  padding: 0 4px 0 6px;
+}
+
+.retro-modal-close {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  padding: 0;
+  line-height: 1;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 3px;
+  background: var(--chrome);
+}
+
+.retro-modal-content {
+  background: var(--chrome);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.retro-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin: 4px -16px -16px -16px;
+  padding: 12px 16px;
+  border-top: 1px solid #999;
+  position: sticky;
+  bottom: -16px;
+  background: var(--chrome);
+}

@@ -1,0 +1,1 @@
+ALTER TABLE settings ADD COLUMN sound_enabled INTEGER NOT NULL DEFAULT 1;

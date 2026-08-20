@@ -1,0 +1,29 @@
+.retro-button {
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 6px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.retro-button:disabled {
+  color: #888;
+  cursor: default;
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-hi),
+    inset -1px -1px 0 var(--bevel-lo);
+}
+
+.retro-button-primary {
+  border-width: 2px;
+  font-weight: 700;
+}
+
+.retro-button-danger {
+  color: #a00;
+  border-color: #a00;
+}
+
+.retro-button-danger:hover {
+  background: #ffe5e5;
+}

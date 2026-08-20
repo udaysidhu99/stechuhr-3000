@@ -1,0 +1,64 @@
+.retro-table-wrap {
+  border: 1px solid #000;
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-lo),
+    inset -1px -1px 0 var(--bevel-hi);
+  background: var(--content-bg);
+  overflow: auto;
+}
+
+.retro-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.retro-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--chrome);
+  border-bottom: 1px solid #000;
+  border-right: 1px solid #999;
+  text-align: left;
+  padding: 6px 8px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.retro-table thead th:last-child {
+  border-right: none;
+}
+
+.retro-table tbody td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+}
+
+.retro-table tbody tr:hover {
+  background: #eef2fb;
+}
+
+.retro-table tbody tr.selected {
+  background: var(--accent);
+  color: #fff;
+}
+
+.retro-table-empty {
+  padding: 24px;
+  text-align: center;
+  color: #666;
+  font-size: 13px;
+}
+
+.retro-table-actions {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.retro-table-actions button {
+  font-size: 12px;
+  padding: 3px 8px;
+  margin-left: 4px;
+}

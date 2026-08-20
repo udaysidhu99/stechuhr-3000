@@ -1,0 +1,60 @@
+@font-face {
+  font-family: "Silkscreen";
+  src: url("../../assets/fonts/Silkscreen-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Silkscreen";
+  src: url("../../assets/fonts/Silkscreen-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --chrome: #cccccc;
+  --content-bg: #ffffff;
+  --text: #000000;
+  --bevel-hi: #ffffff;
+  --bevel-lo: #808080;
+  --accent: #3366cc;
+  --font-display: "Silkscreen", Geneva, "Lucida Grande", Verdana, sans-serif;
+  --font-body: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #6b7f99;
+  font-family: var(--font-body);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.retro-raised {
+  border: 1px solid #000;
+  background: var(--chrome);
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-hi),
+    inset -1px -1px 0 var(--bevel-lo);
+}
+
+.retro-raised:active {
+  box-shadow:
+    inset -1px -1px 0 var(--bevel-hi),
+    inset 1px 1px 0 var(--bevel-lo);
+}
+
+.retro-inset {
+  border: 1px solid #000;
+  background: var(--content-bg);
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-lo),
+    inset -1px -1px 0 var(--bevel-hi);
+}

@@ -1,0 +1,100 @@
+.retro-calendar {
+  width: 300px;
+  flex-shrink: 0;
+  padding: 14px;
+  align-self: flex-start;
+  background: var(--chrome);
+  border-radius: 4px;
+}
+
+.retro-calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.retro-calendar-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  text-align: center;
+  flex: 1;
+}
+
+.retro-calendar-nav {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.retro-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.retro-calendar-weekdays {
+  margin-bottom: 6px;
+}
+
+.retro-calendar-weekday {
+  font-family: var(--font-display);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  padding: 2px 0;
+}
+
+.retro-calendar-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.retro-calendar-day {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  background: var(--content-bg);
+  border: 1px solid #999;
+  font-size: 14px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  border-radius: 4px;
+  color: var(--text);
+}
+
+.retro-calendar-day:hover {
+  background: #eef2fb;
+}
+
+.retro-calendar-day.today {
+  border: 2px solid var(--accent);
+  font-weight: 700;
+}
+
+.retro-calendar-day.selected {
+  background: var(--accent);
+  color: #fff;
+  border-color: #1a3d80;
+}
+
+.retro-calendar-dot {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2a8f3f;
+}
+
+.retro-calendar-day.selected .retro-calendar-dot {
+  background: #fff;
+}

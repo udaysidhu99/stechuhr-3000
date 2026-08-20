@@ -1,0 +1,54 @@
+.log-view-layout {
+  display: flex;
+  gap: 12px;
+  height: 100%;
+  align-items: flex-start;
+}
+
+.log-view {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  flex: 1;
+  min-width: 0;
+}
+
+.log-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.log-period-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.log-period-label {
+  font-family: var(--font-display);
+  font-size: 14px;
+  padding: 0 6px;
+}
+
+.log-toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.log-table-wrap {
+  flex: 1;
+  min-height: 200px;
+}
+
+.log-totals {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  font-size: 14px;
+  padding: 8px 4px;
+  border-top: 1px solid #999;
+}
